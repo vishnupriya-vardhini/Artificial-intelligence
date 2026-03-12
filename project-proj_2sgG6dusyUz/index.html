@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResumeAI - Build Professional Student Resumes Instantly</title>
+    <meta name="description" content="Create professional resumes in minutes with our AI-powered builder designed for students. ATS-friendly templates and smart skill suggestions.">
+    <meta name="keywords" content="resume builder, AI resume, student resume, CV maker, career tools">
+    
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary: #4F46E5;
+            --primary-dark: #4338ca;
+            --secondary: #F59E0B;
+            --bg-light: #F9FAFB;
+            --text-dark: #111827;
+            --text-gray: #4B5563;
+        }
+    }
+
+    @layer utilities {
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        
+        .rotate-y-12 {
+            transform: rotateY(-12deg) rotateX(5deg);
+        }
+        
+        .preserve-3d {
+            transform-style: preserve-3d;
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px) rotateY(-12deg) rotateX(5deg); }
+        50% { transform: translateY(-20px) rotateY(-8deg) rotateX(2deg); }
+        100% { transform: translateY(0px) rotateY(-12deg) rotateX(5deg); }
+    }
+    
+    /* Smooth scrolling */
+    html {
+        scroll-behavior: smooth;
+    }
+    </style>
+</head>
+<body class="bg-[var(--bg-light)] text-[var(--text-dark)] antialiased overflow-x-hidden">
+    <div id="root"></div>
+    
+    <script type="text/babel" src="components/Navbar.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Features.js"></script>
+    <script type="text/babel" src="components/Templates.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
